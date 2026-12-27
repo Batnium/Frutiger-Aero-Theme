@@ -19,10 +19,9 @@ A Frutiger Aero / old Windows style theme for Vencord, made by **Batnium** with 
 - Styled Spotify controls (optional plugin)
 
 ## Installation
-**Local:** Download `FrutigerAero.css`, go to Themes → Open Themes Folder, put the file there and click the load missing themes.
+**Local:** Download `FrutigerAero.theme.css`, go to Themes → Open Themes Folder, put the file there and click the load missing themes.
 
-> **Note:** You need Vencord to be able to do this.
-
+> **Note:** Works with Vencord and BetterDiscord.
 ## Notes
 - Client mods are against Discord's Terms of Service. Use at your own risk.
 - Discord updates may break parts of the theme.
